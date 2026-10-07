@@ -1,0 +1,1 @@
+ DROP INDEX IF EXISTS IX_OrderHistory_CustomerDate ON dbo.OrderHistory;

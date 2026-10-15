@@ -1,0 +1,12 @@
+{
+    "sqltools.connections": [
+        {
+            "name": "DuckDB",
+            "accessMode": "Read/Write",
+            "previewLimit": 200,
+            "driver": "DuckDB",
+            "databaseFilePath": "C:\\Users\\AlumnoM_AI\\Documents\\Pruebas DuckDB\\mi_base_de_datos.duckdb"
+        }
+    ],
+    "sqltools.useNodeRuntime": true
+}

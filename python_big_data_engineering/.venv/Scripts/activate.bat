@@ -8,7 +8,7 @@ if defined _OLD_CODEPAGE (
     "%SystemRoot%\System32\chcp.com" 65001 > nul
 )
 
-set "VIRTUAL_ENV=C:\Users\AlumnoM_AI\Documents\Big data\Master-IA-26-27\python_big_data_engineering\.venv"
+set "VIRTUAL_ENV=C:\Users\javie\Documents\Big data\python_big_data_engineering\.venv"
 
 if not defined PROMPT set PROMPT=$P$G
 

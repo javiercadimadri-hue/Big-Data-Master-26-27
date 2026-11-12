@@ -39,6 +39,7 @@ facturacion_total = reduce(
 )
 
 # 4. Función lambda independiente para clasificar ("Alto" si >= 200, "Normal" en caso contrario)
+# Esta si esta esperando un valor porque no tiene ningun valor al final , importe sera un valor que le atribuiremos cuando ejecutemos la funcion
 clasificar_importe = lambda importe: "Alto" if importe >= 200 else "Normal"
 
 # Aplicamos la función a los importes finales mediante map()

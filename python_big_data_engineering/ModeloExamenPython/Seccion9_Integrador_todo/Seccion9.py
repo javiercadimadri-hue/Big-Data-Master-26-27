@@ -19,7 +19,7 @@ Lista de diccionarios con "cliente", "plato" y "unidades".
 Parte C. Comprehensions
 1. Una lista con el importe de cada pedido (precio_final() × unidades), redondeado a 2 decimales.
 2. Un set con los clientes distintos, ordenado alfabéticamente al mostrarlo.
-3. Un diccionario nombre del plato -> precio final de todos los platos.
+3. Un dicci
 
 Parte D. Programación funcional
 1. Con filter(), obtén los pedidos de platos veganos. Muestra el nombre del plato. Pista: isinstance().

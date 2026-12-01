@@ -1,46 +1,43 @@
-**Laboratorio 5 DP800**
+# Laboratorio 5 – DP-800
 
-1-Creamos la base de datos.
+## 1. Crear la base de datos
 
-![](./media/image.png)
+![Creación de la base de datos](./media/image.png)
 
-2-Conectamos la base de datos en VS code y
-hacemos una query con lo siguiente para meterle las tablas y los datos a
-las tablas
+## 2. Crear las tablas y cargar los datos
 
-![](./media/image2.png)
+Conectamos la base de datos en VS Code y ejecutamos una consulta para crear las tablas e insertar los datos.
 
-3-Añadimos mascara a los empleados
+![Creación de tablas y carga de datos](./media/image2.png)
 
-![](./media/image3.png)
+## 3. Añadir máscara a los empleados
 
-4-Añadimos mascara a los clientes
+![Máscara en la tabla de empleados](./media/image3.png)
 
-![](./media/image4.png)
+## 4. Añadir máscara a los clientes
 
-5-Hacemos un test de un usuario sin los permisos de desenmascaramiento
+![Máscara en la tabla de clientes](./media/image4.png)
 
-![](./media/image5.png)
+## 5. Probar con un usuario sin permisos de desenmascaramiento
 
-6-Creamos usuarios que representen al jefe de ventas de diferentes
-regiones
+![Prueba con usuario sin permiso UNMASK](./media/image5.png)
 
-![](./media/image6.png)
+## 6. Crear usuarios para los jefes de ventas de distintas regiones
 
-7-Hacemos una función que determina que filas puede ver un usuario según
-su región
+![Usuarios por región](./media/image6.png)
 
-![](./media/image7.png)
+## 7. Crear la función que determina qué filas puede ver cada usuario según su región
 
-8-Hacemos una política que aplica la función anterior a la tabla de
-clientes
+![Función de filtrado por región](./media/image7.png)
 
-![](./media/image8.png)
+## 8. Crear la política de seguridad que aplica la función a la tabla de clientes
 
-9-Probamos el Row-Level Security .
+![Política de seguridad](./media/image8.png)
 
-![](./media/image9.png)
+## 9. Probar Row-Level Security
 
-10-Limpiamos la base de datos
+![Prueba de Row-Level Security](./media/image9.png)
 
-![](./media/imagea.png)
+## 10. Limpiar la base de datos
+
+![Limpieza de la base de datos](./media/imagea.png)

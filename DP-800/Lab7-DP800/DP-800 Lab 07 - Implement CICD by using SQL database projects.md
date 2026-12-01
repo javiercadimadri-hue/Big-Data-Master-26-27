@@ -1,60 +1,71 @@
-**DP-800 Lab 07 - Implement CI/CD by using SQL database projects**
+# DP-800 Lab 07 – Implement CI/CD by using SQL database projects
 
--Creo el SQL database Server
+## 1. Crear el servidor de SQL Database
 
-![](./imagenes/media/image.png)
+![Creación del servidor](./imagenes/media/image.png)
 
--Creamos la base de datos
+## 2. Crear la base de datos
 
-![](./imagenes/media/image2.png)
+![Creación de la base de datos](./imagenes/media/image2.png)
 
--Comprobamos que tenemos instalado todo lo necesario
+## 3. Comprobar los requisitos previos
 
-![](./imagenes/media/image3.png)
+Comprobamos que tenemos instalado todo lo necesario.
 
-![](./imagenes/media/image4.png)\
-![](./imagenes/media/image5.png)
+![Requisitos](./imagenes/media/image3.png)
 
--Creamos la tabla en la base de datos que creamos anteriormente en azure
+![Requisitos](./imagenes/media/image4.png)
 
-![](./imagenes/media/image6.png)
+![Requisitos](./imagenes/media/image5.png)
 
-![](./imagenes/media/image7.png)
+## 4. Crear la tabla en la base de datos de Azure
 
-![](./imagenes/media/image8.png)
+Creamos la tabla en la base de datos que creamos anteriormente en Azure.
 
--Creamos el gitignore y ponemos lo siguiente
+![Creación de la tabla](./imagenes/media/image6.png)
 
-![](./imagenes/media/image9.png)
+![Creación de la tabla](./imagenes/media/image7.png)
 
--Creamos un repositorio mediante la terminal
+![Creación de la tabla](./imagenes/media/image8.png)
 
-![](./imagenes/media/imagea.png)
+## 5. Crear el `.gitignore`
 
-![](./imagenes/media/imageb.png)
+Creamos el archivo `.gitignore` con el siguiente contenido:
 
--Hacemos lo siguiente
+![Contenido del .gitignore](./imagenes/media/image9.png)
 
-![](./imagenes/media/imagec.png)
+## 6. Crear el repositorio desde la terminal
 
--Subimos todo al repositorio que hemos creado anteriormente:
+![Creación del repositorio](./imagenes/media/imagea.png)
 
-![](./imagenes/media/imaged.png)
+![Creación del repositorio](./imagenes/media/imageb.png)
 
--Ahora vamos a runear una serie de consultas
+Ejecutamos lo siguiente:
 
-![](./imagenes/media/imagee.png)
+![Comandos](./imagenes/media/imagec.png)
 
--Comprobamos que todo funciona como deberia
+## 7. Subir el proyecto al repositorio
 
-![](./imagenes/media/imagef.png)
+Subimos todo al repositorio que creamos anteriormente:
 
--Actualizamos el despliegue local
+![Push al repositorio](./imagenes/media/imaged.png)
 
-![](./imagenes/media/image10.png)
+## 8. Ejecutar y comprobar las consultas
 
-![](./imagenes/media/image11.png)Volvemos a hacer push
+Ejecutamos una serie de consultas:
 
--Hacemos esta consulta
+![Consultas](./imagenes/media/imagee.png)
 
-![](./imagenes/media/image12.png)
+Comprobamos que todo funciona como debería:
+
+![Comprobación](./imagenes/media/imagef.png)
+
+## 9. Actualizar el despliegue local
+
+![Actualización del despliegue local](./imagenes/media/image10.png)
+
+![Actualización del despliegue local](./imagenes/media/image11.png)
+
+Volvemos a hacer `push` y ejecutamos esta consulta:
+
+![Consulta final](./imagenes/media/image12.png)

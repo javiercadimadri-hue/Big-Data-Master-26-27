@@ -1,146 +1,157 @@
-**DP-800 Lab 06 - Optimize database performance**
+# DP-800 Lab 06 – Optimize database performance
 
--Creo el server de la database en azure
+## 1. Preparación del entorno
 
-![](./imagenes/media/image.png)
+1. Creamos el servidor de la base de datos en Azure.
 
--Creo la base de datos
+   ![Creación del servidor](./imagenes/media/image.png)
 
-![](./imagenes/media/image2.png)
+2. Creamos la base de datos.
 
--Nos conectamos a la base de datos y creamos las tablas
+   ![Creación de la base de datos](./imagenes/media/image2.png)
 
-![](./imagenes/media/image3.png)
+3. Nos conectamos a la base de datos y creamos las tablas.
 
--Verificamos que se haya creado todo bien
+   ![Creación de las tablas](./imagenes/media/image3.png)
 
-![](./imagenes/media/image4.png)
+4. Verificamos que todo se ha creado correctamente.
 
--Activamos el query store:
+   ![Verificación](./imagenes/media/image4.png)
 
-![](./imagenes/media/image5.png)
+## 2. Query Store
 
--Verificamos que el query store esta activo
+1. Activamos Query Store.
 
-![](./imagenes/media/image6.png)
+   ![Activación de Query Store](./imagenes/media/image5.png)
 
--Le damos a incluir plan de ejecucion y ejecutamos la siguiene query
-para ver el plan de ejecucion
+2. Verificamos que Query Store está activo.
 
-![](./imagenes/media/image7.png)
+   ![Query Store activo](./imagenes/media/image6.png)
 
--Creamos el siguiente indice
+## 3. Planes de ejecución e índices
 
-![](./imagenes/media/image8.png)
+1. Activamos la opción *Incluir plan de ejecución real* y ejecutamos la siguiente consulta para ver el plan de ejecución.
 
--Ejecutamos de nuevo la query para ver la diferencia después de crear el
-indice
+   ![Plan de ejecución inicial](./imagenes/media/image7.png)
 
-![](./imagenes/media/image9.png)
+2. Creamos el siguiente índice.
 
--Ejecutamos la siguiente consulta
+   ![Creación del índice](./imagenes/media/image8.png)
 
-![](./imagenes/media/imagea.png)
+3. Ejecutamos de nuevo la consulta para ver la diferencia después de crear el índice.
 
--Ejecutamos la siguiente consulta
+   ![Plan de ejecución con índice](./imagenes/media/image9.png)
 
-![](./imagenes/media/imageb.png)
+4. Ejecutamos la siguiente consulta.
 
--Ejecutamos la siguiente salida
+   ![Consulta](./imagenes/media/imagea.png)
 
-![](./imagenes/media/imagec.png)
+5. Ejecutamos la siguiente consulta.
 
--Hacemos clear del query store
+   ![Consulta](./imagenes/media/imageb.png)
 
-![](./imagenes/media/imaged.png)
+6. Revisamos la siguiente salida.
 
--Eliminamos el index
+   ![Salida](./imagenes/media/imagec.png)
 
-![](./imagenes/media/imagee.png)
+7. Limpiamos Query Store.
 
--Creamos un nonclustered index
+   ![Limpieza de Query Store](./imagenes/media/imaged.png)
 
-![](./imagenes/media/imagef.png)
+8. Eliminamos el índice.
 
--Insertamos 50000 rows
+   ![Eliminación del índice](./imagenes/media/imagee.png)
 
-![](./imagenes/media/image10.png)
+9. Creamos un índice no agrupado (*nonclustered index*).
 
--Actualizamos las estadisticas para actualizar el optimizador
+   ![Índice no agrupado](./imagenes/media/imagef.png)
 
-![](./imagenes/media/image11.png)
+10. Insertamos 50 000 filas.
 
-\- 5. Crea un procedimiento almacenado que envuelva la consulta de
-pedidos de los clientes.
+    ![Inserción de 50 000 filas](./imagenes/media/image10.png)
 
-![](./imagenes/media/image12.png)
+11. Actualizamos las estadísticas para que el optimizador disponga de información actualizada.
 
--Limpiamos la cache de los procedimientos almacenados
+    ![Actualización de estadísticas](./imagenes/media/image11.png)
 
-![](./imagenes/media/image13.png)
+## 4. Procedimientos almacenados y regresiones de rendimiento
 
--Ejecutamos lo siguiente
+1. Creamos un procedimiento almacenado que encapsula la consulta de pedidos de los clientes.
 
-![](./imagenes/media/image14.png)
+   ![Procedimiento almacenado](./imagenes/media/image12.png)
 
--Miramos cuanto tarda la siguiente consulta
+2. Limpiamos la caché de planes de los procedimientos almacenados.
 
-![](./imagenes/media/image15.png)
+   ![Limpieza de la caché](./imagenes/media/image13.png)
 
--Ejecutamos lo sigueitne
+3. Ejecutamos lo siguiente.
 
-![](./imagenes/media/image16.png)
+   ![Ejecución](./imagenes/media/image14.png)
 
--Vemos cuales han sido las consultas que mas recursos han consumido
+4. Medimos cuánto tarda la siguiente consulta.
 
-![](./imagenes/media/image17.png)
+   ![Tiempo de la consulta](./imagenes/media/image15.png)
 
--Para la siguiente consulta tenemosuqe forzar el plan
+5. Ejecutamos lo siguiente.
 
-![](./imagenes/media/image18.png)
+   ![Ejecución](./imagenes/media/image16.png)
 
-![](./imagenes/media/image19.png)
+6. Consultamos cuáles han sido las consultas que más recursos han consumido.
 
-![](./imagenes/media/image1a.png)
+   ![Consultas con mayor consumo](./imagenes/media/image17.png)
 
-Comprobamos que todo funciona correctamente
+7. Para la siguiente consulta, forzamos el plan de ejecución.
 
--Volvemos a dejar el index y dropeamos el procedure
+   ![Forzar plan](./imagenes/media/image18.png)
 
-![](./imagenes/media/image1b.png)
+   ![Forzar plan](./imagenes/media/image19.png)
 
--Aplicamos un Query Store hint
+   ![Forzar plan](./imagenes/media/image1a.png)
 
-![](./imagenes/media/image1c.png)
+   Comprobamos que todo funciona correctamente.
 
--Ejecutamos la siguiente consulta
+8. Restauramos el índice y eliminamos el procedimiento almacenado.
 
-![](./imagenes/media/image1d.png)
+   ![Restaurar índice y eliminar procedimiento](./imagenes/media/image1b.png)
 
--Ejecutamos lo siguiente
+## 5. Query Store hints
 
-![](./imagenes/media/image1e.png)
+1. Aplicamos un Query Store hint.
 
-![](./imagenes/media/image1f.png)
+   ![Query Store hint](./imagenes/media/image1c.png)
 
--Ejecutamos lo siguiente en 3 ventanas distintas
+2. Ejecutamos la siguiente consulta.
 
-![](./imagenes/media/image20.png)
+   ![Consulta](./imagenes/media/image1d.png)
 
--Esta se tiene que quedar asi
+3. Ejecutamos lo siguiente.
 
-![](./imagenes/media/image21.png)
+   ![Ejecución](./imagenes/media/image1e.png)
 
-![](./imagenes/media/image22.png)
+   ![Resultado](./imagenes/media/image1f.png)
 
-![](./imagenes/media/image23.png)
+## 6. Bloqueos
 
--En la primera ventana hacemos lo siguiente:
+1. Ejecutamos lo siguiente en tres ventanas distintas.
 
-![](./imagenes/media/image24.png)
+   ![Consultas en tres ventanas](./imagenes/media/image20.png)
 
--Eliminamos todo
+2. Esta consulta debe quedarse en espera (bloqueada).
 
-![](./imagenes/media/image25.png)
+   ![Consulta bloqueada](./imagenes/media/image21.png)
 
-![](./imagenes/media/image26.png)
+   ![Consulta bloqueada](./imagenes/media/image22.png)
+
+   ![Consulta bloqueada](./imagenes/media/image23.png)
+
+3. En la primera ventana ejecutamos lo siguiente:
+
+   ![Primera ventana](./imagenes/media/image24.png)
+
+## 7. Limpieza
+
+Eliminamos todos los recursos creados.
+
+![Limpieza](./imagenes/media/image25.png)
+
+![Limpieza](./imagenes/media/image26.png)

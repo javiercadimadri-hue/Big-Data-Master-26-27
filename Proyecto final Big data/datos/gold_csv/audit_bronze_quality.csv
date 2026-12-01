@@ -1,0 +1,15 @@
+tabla,chequeo,filas
+bronze_orders_shipments,unit_price_no_positivo,42
+bronze_orders_shipments,actual_days_nulo,26
+bronze_orders_shipments,customer_id_nulo,52
+bronze_orders_shipments,quantity_no_positiva,53
+bronze_orders_shipments,duplicados,53
+bronze_orders_shipments,cliente_inexistente,52
+bronze_orders_shipments,order_id_nulo,0
+bronze_customers,customer_id_nulo,5
+bronze_customers,edad_fuera_rango,18
+bronze_customers,duplicados,12
+bronze_orders_shipments,total_filas,853
+bronze_customers,email_sin_arroba,12
+bronze_customers,segmento_nulo,19
+bronze_customers,total_filas,167

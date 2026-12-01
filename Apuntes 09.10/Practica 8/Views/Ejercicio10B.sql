@@ -1,1 +1,0 @@
-ALTER TABLE dbo.artistas ALTER COLUMN nombre NVARCHAR(150);

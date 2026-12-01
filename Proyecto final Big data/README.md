@@ -2,13 +2,6 @@
 
 Alumno: Javier Abadía Alfaro · Empresa del caso: Iberian Cloud Logistics & E-Commerce S.L.
 
-## Entregables
-| Entregable | Ruta |
-|---|---|
-| Informe Ejecutivo (PDF) | `informe/Informe_Ejecutivo_Iberian_Logistics.pdf` |
-| Notebook ejecutado en Fabric | `notebooks/ejecutado/Caso_Practico_Medallion_Polyglot_Fabric_EJECUTADO.ipynb` (+ `.html`) |
-| Dashboard Power BI (3 páginas) | `powerbi/Dashboard_Iberian_Logistics.pbix` |
-
 ## Estructura
 - `enunciado/` – notebook original del caso.
 - `notebooks/` – notebook resuelto (fuente importada en Fabric) y `ejecutado/` con las salidas.
@@ -25,9 +18,9 @@ Alumno: Javier Abadía Alfaro · Empresa del caso: Iberian Cloud Logistics & E-C
 - Modelo semántico Direct Lake `Iberian_Logistics_Gold` (12 medidas DAX) e informe `Dashboard_Iberian_Logistics`.
 
 ## Nota técnica
-El intérprete Scala de Fabric necesita `OuterScopes.addOuterScope(this)` en la misma línea que cada `case class` para que funcionen los encoders de `Dataset[T]` (ver sección 2 del informe).
+El intérprete Scala de Fabric necesita `OuterScopes.addOuterScope(this)` en la misma línea que cada `case class` para que funcionen los encoders de `Dataset[T]` 
 
-## Despliegue a producción (nota extra)
+## Despliegue a producción 
 Según indicó el profesor, en Fabric se considera producción el **flujo en streaming** junto con la **publicación en una Fabric App**:
 - `notebooks/Streaming_Tiempo_Real_Fabric.ipynb` (ejecutado en `notebooks/ejecutado/Streaming_Tiempo_Real_Fabric_EJECUTADO.*`): un generador de pedidos en tiempo real alimenta un pipeline de Spark Structured Streaming que escribe en Bronze, Silver y Gold (`stream_bronze_orders`, `stream_silver_orders`, `stream_gold_sales_minute`, `stream_gold_sla_carrier`).
 - Modelo semántico `Iberian_Logistics_Gold`: incluye las tablas de streaming y las medidas `Pedidos RT`, `Facturacion RT` y `SLA RT %`. El informe tiene una página nueva, "4. Tiempo real (Streaming)".
